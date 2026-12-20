@@ -26,8 +26,6 @@ result(num1, num2)
 
 ## Output
 
-![Question-2 Output](screenshots/Question-2-output.png)
-
 ```text
 Enter first number: 17
 Enter second number: 5

@@ -20,8 +20,6 @@ print("Binary representation of", a, "is:", binary_value)
 
 ## Output
 
-![Question-1 Output](screenshots/Question-1-output.png)
-
 ```text
 Binary representation of 16 is: 0b10000
 ```

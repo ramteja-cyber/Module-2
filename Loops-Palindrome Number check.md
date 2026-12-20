@@ -36,8 +36,6 @@ else:
 
 ## Output
 
-![Question-5 Output](screenshots/Question-5-output.png)
-
 ```text
 Enter a number: 121
 121 is a Palindrome number.

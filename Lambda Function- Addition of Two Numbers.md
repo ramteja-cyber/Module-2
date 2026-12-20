@@ -23,8 +23,6 @@ print("Sum:", f(num1, num2))
 
 ## Output
 
-![Question-3 Output](screenshots/Question-3-output.png)
-
 ```text
 Enter first number: 15
 Enter second number: 25

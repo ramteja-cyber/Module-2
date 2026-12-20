@@ -45,8 +45,6 @@ for n in range(rows):
 
 ## Output
 
-![Question-4 Output](screenshots/Question-4-output.png)
-
 ```text
 Enter the number of rows: 5
     1 
